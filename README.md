@@ -1,6 +1,6 @@
 # Report Checker
 
-Checks a Word or PowerPoint report before you send it.
+Checks a PDF, Word or PowerPoint report before you send it.
 
 **[Open it: reportchecker.web.app](https://reportchecker.web.app)**
 
@@ -36,13 +36,14 @@ It also works on a phone.
 
 - **The report stays on the device.** It is read inside the browser. Only the text of each reference is sent, to look it up in Crossref, DOI.org, DataCite, Open Library and OpenAlex.
 - **"Not found" does not mean "made up".** Company reports, laws and news are often missing from these lists, so the app says to search the web before removing a source.
+- **It says when it is not certain.** If one of the public lists does not answer, the app says so instead of "not found".
 - **Written rules only.** The same report always gets the same checks, and every finding says why it is there. It finds mistakes that follow a clear rule, not every mistake.
 
 ## How it is made
 
-A website written in plain JavaScript, with no server and no outside libraries. 85 automatic tests check the rules.
+A website written in plain JavaScript, with no server. 125 automatic tests check the rules and the reading of files.
 
-It reads .docx and .pptx files and pasted text. It does not read PDFs yet.
+It reads PDF, .docx and .pptx files and pasted text. A PDF only stores where each letter stands, so the app puts the paragraphs, tables, columns and reference lists back together itself. The letters are read with Mozilla's [pdf.js](https://mozilla.github.io/pdf.js/). Scanned PDFs cannot be read, because their pages are pictures.
 
 The code is private. If you are an employer or a teacher, write to jiyabalyan.jb@gmail.com to see it.
 
