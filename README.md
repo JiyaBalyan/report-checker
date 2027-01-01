@@ -1,6 +1,6 @@
 # Report Checker
 
-Checks a PDF, Word or PowerPoint report before you send it.
+**So that you do not have to embarrass yourself in a last-minute meeting.** Check any kind of report before you present it: PDF, Word or PowerPoint.
 
 **[Open it: reportchecker.web.app](https://reportchecker.web.app)**
 
@@ -9,6 +9,10 @@ Free, with no sign-in. Press **Try an example** to see it on a made-up report.
 ![The first page](pictures/first-page.png)
 
 ## The problem
+
+You have worked on the report for weeks. You are ten minutes into presenting it, and someone asks, "Why is this number different on page 9?" It is a small slip, but it is hard to catch on your own. After the tenth reading, your eyes see what you meant to write, not what is on the page. A colleague could check it, but it is late and the meeting is in the morning.
+
+Report Checker is the second pair of eyes you never have time to ask for.
 
 A long report is often written by several people over many days. A number is updated on one page and not on another. The shares in a table add up to 105%. A source copied from an AI answer does not exist. Spelling checkers do not look for any of this, and one such mistake can make a reader doubt the whole report.
 
@@ -31,6 +35,10 @@ Each finding shows the page and the exact words. The reader decides: open it in 
 It also works on a phone.
 
 <img src="pictures/phone.png" width="640" alt="Report Checker on a phone">
+
+## Tested
+
+By people, on real reports.
 
 ## Decisions behind it
 
