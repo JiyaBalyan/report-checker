@@ -8,7 +8,7 @@ Free, with no sign-in. Press **Try an example** to see it on a made-up report.
 
 ![A short look at the app](pictures/demo.gif)
 
-[Watch the full video](report-checker-demo.mp4)
+[Download the full video](https://github.com/JiyaBalyan/report-checker/raw/main/report-checker-demo.mp4) (77 seconds)
 
 The report in the video is made up.
 
