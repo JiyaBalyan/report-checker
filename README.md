@@ -6,6 +6,12 @@
 
 Free, with no sign-in. Press **Try an example** to see it on a made-up report.
 
+![A short look at the app](pictures/demo.gif)
+
+[Watch the full video](report-checker-demo.mp4)
+
+The report in the video is made up.
+
 ![The first page](pictures/first-page.png)
 
 ## The problem
