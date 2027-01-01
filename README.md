@@ -8,7 +8,7 @@ Free, with no sign-in. Press **Try an example** to see it on a made-up report.
 
 ![A short look at the app](pictures/demo.gif)
 
-[Download the full video](https://github.com/JiyaBalyan/report-checker/raw/main/report-checker-demo.mp4) (77 seconds)
+[Watch the full video](https://reportchecker.web.app/how-to.mp4) (96 seconds) · [Privacy policy](https://reportchecker.web.app/privacy.html)
 
 The report in the video is made up.
 
@@ -38,6 +38,14 @@ A long report is often written by several people over many days. A number is upd
 
 Each finding shows the page and the exact words. The reader decides: open it in the report, or mark it as fine. The list can be saved as a PDF.
 
+## How it helps you fix them
+
+Every finding says what to do about it. In a Word file, one press puts the change in a copy of the file: "Change 54% to 45%", "Change 2004 to 1999", "Correct the DOI". Fonts, pictures and layout stay as they are, and the first file is never changed.
+
+Where only the writer can know the answer, the app does not guess. If the revenue is ₹4.2 crore on one page and ₹4.5 crore on another, it asks which one is right and then uses it in both places.
+
+If a source is cited but missing from the list, it looks for the full reference and has it ready to copy in APA style. For PDF and PowerPoint files it says what to change.
+
 It also works on a phone.
 
 <img src="pictures/phone.png" width="640" alt="Report Checker on a phone">
@@ -48,14 +56,14 @@ By people, on real reports.
 
 ## Decisions behind it
 
-- **The report stays on the device.** It is read inside the browser. Only the text of each reference is sent, to look it up in Crossref, DOI.org, DataCite, Open Library and OpenAlex.
+- **The report stays on the device.** It is read inside the browser. Only the text of each reference is sent, to look it up in Crossref, DOI.org, DataCite, Open Library and OpenAlex. Corrected files are made on the device too.
 - **"Not found" does not mean "made up".** Company reports, laws and news are often missing from these lists, so the app says to search the web before removing a source.
 - **It says when it is not certain.** If one of the public lists does not answer, the app says so instead of "not found".
 - **Written rules only.** The same report always gets the same checks, and every finding says why it is there. It finds mistakes that follow a clear rule, not every mistake.
 
 ## How it is made
 
-A website written in plain JavaScript, with no server. 125 automatic tests check the rules and the reading of files.
+A website written in plain JavaScript, with no server. Automatic tests open it in a real browser, correct Word files with it and check the result.
 
 It reads PDF, .docx and .pptx files and pasted text. A PDF only stores where each letter stands, so the app puts the paragraphs, tables, columns and reference lists back together itself. The letters are read with Mozilla's [pdf.js](https://mozilla.github.io/pdf.js/). Scanned PDFs cannot be read, because their pages are pictures.
 
